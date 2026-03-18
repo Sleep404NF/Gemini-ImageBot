@@ -7,7 +7,7 @@ import requests
 app = FastAPI(title="이미지 챗봇 API")
 
 # 제미나이 API 설정
-GEMINI_API_KEY = "AIzaSyDz-sIKA6HzBWD_AEdZ1yRVixb8E0Nf9aQ"
+GEMINI_API_KEY = ""
 genai.configure(api_key=GEMINI_API_KEY)
 
 # 테스트 주소
